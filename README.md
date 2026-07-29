@@ -18,7 +18,7 @@
 🔥 Building Full Stack Applications
 
 📫 Reach Me:
-**your-email@gmail.com**
+**imad31910@gmail.com**
 
 🌍 Location:
 **Peshawar, Pakistan**
@@ -57,9 +57,9 @@
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=imadpervezdurrani&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imadpervezdurrani&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -69,7 +69,7 @@
 
 <p align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight"/>
+<img src="https://streak-stats.demolab.com?user=imadpervezdurrani&theme=tokyonight"/>
 
 </p>
 
@@ -79,7 +79,7 @@
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=imadpervezdurrani&theme=tokyonight&row=1&column=7"/>
 
 </p>
 
@@ -89,7 +89,7 @@
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=imadpervezdurrani&theme=tokyo-night"/>
 
 </p>
 
@@ -115,15 +115,15 @@
 
 <p>
 
-<a href="https://linkedin.com/in/YOUR_LINK">
+<a href="https://linkedin.com/in/imaddurrani41">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/imadpervezdurrani">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="mailto:your-email@gmail.com">
+<a href="mailto:imad31910@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
@@ -139,7 +139,7 @@
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=imadpervezdurrani&label=Profile+Views&color=0e75b6&style=flat"/>
 
 </p>
 
